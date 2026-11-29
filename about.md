@@ -32,3 +32,5 @@ Escríbenos a [club@ejemplo.com](mailto:club@ejemplo.com). Nos reunimos **los ju
 ---
  
 *Sitio ficticio creado para una práctica del módulo Implantación de Aplicaciones Web.*
+
+**Aviso:** versión publicada en AWS Amplify.
