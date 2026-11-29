@@ -5,7 +5,7 @@ nav_order: 3
 permalink: /about/
 ---
  
-# Quiénes somos
+# Quiénes somos (importante)
  
 ![Grupo del club durante una ruta]({{ '/assets/images/club.jpg' | relative_url }})
  
